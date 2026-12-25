@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I.E.S. — Infinite Energy Solutions</title>
+  <meta name="description" content="Infinite Energy Solutions. Closing the loop on global energy. Propane, crude, photovoltaic, wind, and autonomous conversion at planetary scale." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== TOP UTILITY BAR ===================== -->
+  <div class="utilitybar">
+    <div class="wrap util-inner">
+      <div class="util-left">
+        <span class="util-item">GLOBAL HQ · SECTOR 7</span>
+        <span class="util-sep">/</span>
+        <span class="util-item">ISO 50001 CERTIFIED</span>
+        <span class="util-sep">/</span>
+        <span class="util-item" id="util-clock">--:--:-- UTC</span>
+      </div>
+      <div class="util-right">
+        <span class="util-item pill" id="util-status">● SYSTEMS NOMINAL</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="masthead" id="masthead">
+    <div class="wrap mast-inner">
+      <a class="brand" data-route="Overview" href="#">
+        <img class="brand-logo" src="assets/logo.png" alt="I.E.S. — Infinite Energy Solutions" style="height:38px;width:auto;display:block" />
+        <span class="wm" style="display:flex;flex-direction:column;justify-content:center;line-height:1.05;position:relative;top:2px">
+          <b style="font-size:13px;letter-spacing:.1em;color:#0f5132;font-weight:800">INFINITE ENERGY SOLUTIONS</b>
+          <span style="font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#7d7d7d;margin-top:4px">Global Operations</span>
+        </span>
+      </a>
+      <nav class="mainnav">
+        <a data-route="Technology">Technology</a>
+        <a data-route="Operations">Operations</a>
+        <a data-route="Sustainability">Sustainability</a>
+        <a data-route="Research">Research</a>
+        <a data-route="Newsroom">Newsroom</a>
+        <a href="ieh/model/index.html" class="nav-shade">Operational Console</a>
+        <a href="ieh/index.html" class="nav-cta">Documentation</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== AUDIO BAR (shared acoustic track) ===================== -->
+  <div class="ies-audiobar">
+    <div class="wrap" id="ab-root"></div>
+  </div>
+
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow" id="hero-eyebrow">Infinite Energy Solutions</p>
+        <h1 id="hero-headline">Closing the loop on global energy.</h1>
+        <p class="hero-sub" id="hero-sub">
+          We operate a single, self-sustaining energy system — one continuous loop in which
+          every form of power becomes every other. No isolated source. No measurable end.
+          Only energy, in perpetual return.
+        </p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary" data-route="Explore the Loop">Explore the Loop</a>
+          <a href="ieh/index.html" class="btn btn-ghost">Exhibition Documentation →</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <div class="loop-visual" id="loop-visual"><!-- canvas injected --></div>
+        <p class="figure-caption">Fig. 0.1 — Continuous conversion substrate, real-time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GENERATED FEED ===================== -->
+  <main id="feed" class="feed"><!-- infinite generated sections --></main>
+
+  <!-- sentinel for infinite scroll -->
+  <div id="sentinel" class="sentinel">
+    <div class="loader"><span></span><span></span><span></span></div>
+    <p>Synthesizing additional disclosures…</p>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <strong>I.E.S.</strong>
+        <p>Infinite Energy Solutions plc. A perpetually operating entity.</p>
+      </div>
+      <div class="foot-col"><h4>Divisions</h4><a href="#">Hydrocarbon</a><a href="#">Photovoltaic</a><a href="#">Kinetic</a><a href="#">Autonomous</a></div>
+      <div class="foot-col"><h4>Company</h4><a href="#">Leadership</a><a href="#">Governance</a><a href="#">Ethics</a><a href="#">Careers</a></div>
+      <div class="foot-col"><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Disclosures</a><a href="#">Cookies</a></div>
+    </div>
+    <div class="wrap foot-fine">
+      <span>© <span id="foot-year">2047</span> Infinite Energy Solutions. All rights reserved, in perpetuity.</span>
+      <span id="foot-uptime">Uptime: ∞</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="charts.js"></script>
+  <script src="imagery.js"></script>
+  <script src="generators.js"></script>
+  <script src="main.js"></script>
+  <script src="kiosk.js"></script>
+  <script src="audiobar.js"></script>
+  <script>
+    IEHAudioBar({ mount: "#ab-root", src: "ieh/assets/acoustic-track.mp3", autoplay: "resume", label: "Conversion Loop", sublabel: "Operational Acoustic Timeline", cues: true });
+  </script>
+</body>
+</html>

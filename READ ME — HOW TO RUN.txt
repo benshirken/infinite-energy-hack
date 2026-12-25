@@ -1,0 +1,98 @@
+I.E.S. — INFINITE ENERGY SOLUTIONS
+How to run this on any Mac
+===================================================
+
+THE SHORT VERSION
+-----------------
+Double-click  index.html
+
+That's it. It opens in your browser and runs.
+
+No internet connection needed.
+No Python, no installing anything, no Terminal.
+Works on any Mac, straight off a USB drive or hard drive.
+
+
+WHY IT'S THAT SIMPLE
+--------------------
+Everything the site needs is inside this folder. All the
+photography is drawn by the site itself as it runs
+(imagery.js), so there are no images to download and
+nothing to fetch from a server. Unplug the network
+entirely and it behaves exactly the same.
+
+
+FULLSCREEN (TWO WAYS)
+---------------------
+
+IMPORTANT: there are two different kinds of fullscreen on a
+Mac, and only one of them stays put.
+
+WAY 1 — ordinary fullscreen (escapable)
+Double-click index.html, then press Control + Command + F.
+This is the normal macOS fullscreen. It is DESIGNED to be
+easy to get out of: the browser toolbar slides back down
+whenever the mouse goes near the top of the screen, and Esc
+leaves fullscreen. Fine for looking at it yourself. Not
+suitable for leaving unattended.
+
+WAY 2 — locked fullscreen / kiosk (what you want for a show)
+Double-click:
+
+    Open IES Fullscreen.command
+
+Nothing but the site is on screen. No toolbar, no tabs, no
+address bar, and they don't come back when the mouse goes to
+the top. A reminder appears in the bottom corner on arrival,
+and again whenever someone touches the mouse or keyboard:
+
+    (Command)Q TO EXIT
+
+To exit, hold Command and press Q.
+
+THIS NEEDS CHROME. Locked fullscreen relies on Chrome's kiosk
+mode (Brave and Edge work too). Safari has no such mode. If
+the Mac has none of them, the launcher will tell you so
+instead of silently dropping you into Way 1. Chrome is a free
+download from google.com/chrome and takes a couple of minutes.
+
+The first time you open the launcher, macOS may warn that it's
+from an unidentified developer. To allow it:
+   Right-click the file > Open > Open
+(Or: System Settings > Privacy & Security > "Open Anyway")
+
+If double-clicking the launcher does nothing at all, it lost
+its "executable" flag in transit, because drives formatted for
+Windows can't store that flag. The easy fix is to copy this
+whole folder onto the Mac's own hard drive first (drag it to
+the Desktop) and run it from there. If it still won't start,
+open Terminal and run:
+
+    chmod +x "/path/to/Open IES Fullscreen.command"
+
+Dragging the file into the Terminal window types its path for you.
+
+
+TO PUT IT ON ANOTHER MAC
+------------------------
+Copy this whole folder to a USB drive or hard drive, then
+copy it onto the other Mac (or just run it from the drive).
+Keep the folder together — the files reference each other
+by name, so they all need to stay side by side.
+
+
+WHAT'S IN HERE
+--------------
+index.html ............ the site — double-click this
+styles.css ............ all the visual design
+data.js ............... the content banks it writes from
+generators.js ......... assembles sections from the banks
+charts.js ............. draws the charts and gauges
+imagery.js ............ draws the photography
+main.js ............... the loop animation + infinite scroll
+assets/ ............... the logo
+imagery-preview.html .. contact sheet of every photo scene
+ig/ ................... Instagram post layouts + renders
+
+The .bak files are backups from the last round of edits.
+They aren't used by the site and can be deleted.

@@ -1,0 +1,39 @@
+newmtl Floor
+Kd 0.55 0.55 0.55
+illum 1
+d 1.0
+
+newmtl Walls
+Kd 0.80 0.78 0.74
+illum 1
+d 1.0
+
+newmtl Partition
+Kd 0.86 0.84 0.80
+illum 1
+d 1.0
+
+newmtl Ceiling
+Kd 0.72 0.72 0.75
+illum 1
+d 1.0
+
+newmtl Beams
+Kd 0.90 0.72 0.35
+illum 1
+d 1.0
+
+newmtl Columns
+Kd 0.80 0.78 0.72
+illum 1
+d 1.0
+
+newmtl Doors
+Kd 0.45 0.28 0.18
+illum 1
+d 1.0
+
+newmtl Windows
+Kd 0.40 0.65 0.85
+illum 1
+d 1.0

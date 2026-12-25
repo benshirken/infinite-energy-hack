@@ -1,0 +1,19 @@
+# OS / editor cruft
+.DS_Store
+
+# backups from earlier edits
+*.bak
+*.bak2
+
+# Electron desktop build + Instagram layouts — not part of the web host
+electron/
+app/
+dist/
+ig/
+
+# stray / personal images not used by the site
+assets/1.jpg
+assets/29S_Logo_Final_1080px_1.png
+assets/4c74715d-e9e9-428f-b0c1-0ad2f1449bcf.jpeg
+assets/AJG.png
+assets/IMG_2121.JPG

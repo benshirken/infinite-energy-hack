@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>I.E.S. — synthetic photography contact sheet</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { padding: 40px 0; }
+    .sheet { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .cell .media { aspect-ratio: 16/9; }
+    .cell .cap { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em;
+                 color: var(--gray); margin-top: 8px; }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    .note { color: var(--ink-soft); font-size: 14px; margin: 0 0 30px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Synthetic photography — contact sheet</h1>
+    <p class="note">Every frame below is generated locally by <code>imagery.js</code>.
+       No network requests. Reload for new exposures.</p>
+    <div class="sheet" id="sheet"></div>
+  </div>
+
+  <script src="imagery.js"></script>
+  <script>
+    const WORDS = ["factory","warehouse","industrial","oil,refinery","solar,panel","wind,turbine",
+      "power,plant","pipeline","machinery","forest","mountains,landscape","server,room",
+      "robot,industrial","mining","steel,mill","oil,rig","electrical,grid","smokestack",
+      "turbine","hydro,dam","solar,farm","laboratory","data,center","excavator",
+      "storage,tank","transmission,tower","refinery,night","drone"];
+
+    const sheet = document.getElementById("sheet");
+    WORDS.forEach((w, i) => {
+      const cell = document.createElement("div");
+      cell.className = "cell";
+      cell.innerHTML =
+        `<div class="media ratio-wide">
+           <img src="${IMAGERY.photo(w, 960, 540, 4100 + i * 7)}" alt="${w}"/>
+         </div>
+         <div class="cap">${w.replace(/,/g, " ")} &middot; ${IMAGERY.sceneFor(w)}</div>`;
+      sheet.appendChild(cell);
+    });
+  </script>
+</body>
+</html>
